@@ -1,46 +1,81 @@
 # Hi, I'm Jinren Xu 👋
 
-**Independent software developer · Educational technology · Classical pianist**
+**Independent software developer | Chess education & EdTech | Mathematics | Classical piano**
 
-Based in Helsinki, Finland. I build learning tools that combine domain knowledge, software engineering and structured practice. My interests span chess education, applied AI, mathematics and music.
+📍 Helsinki, Finland
 
-## Selected projects
+I build learning software around a practical question: **how can someone turn an understanding of their mistakes into better decisions and a sustainable practice routine?** My work brings together chess, software development, educational product design and systematic practice. I am exploring early-stage entrepreneurship in Finland while studying classical piano and mathematics.
 
-### [Chess Basics](https://github.com/prokofievf1/chess-basics-public)
-An open-source, cross-platform chess learning application for Windows, Linux and Android.
+## Projects and evidence
 
-- Offline lessons, tactical puzzles and endgame training
-- Opening study and recall using personal PGN material
-- Stockfish-assisted analysis, practice and mistake review
-- Installable builds, release history and ongoing development
+| Project | Status | Explore |
+| --- | --- | --- |
+| **Chess Basics** | Public, cross-platform releases | [Repository](https://github.com/prokofievf1/chess-basics-public) · [Stable download](https://github.com/prokofievf1/chess-basics-public/releases/latest) |
+| **Okorp Chess** | In development; preparing for Android release and user validation | Product overview below |
+| **Chess Basics Puzzle Variants** | Public PGN exercise collection | [Data and documentation](https://github.com/prokofievf1/chess-basics-puzzle-variants) |
 
-[Source code](https://github.com/prokofievf1/chess-basics-public) · [Download releases](https://github.com/prokofievf1/chess-basics-public/releases)
+### Chess Basics — learning and practice
 
-### Okorp Chess — in development
-A next-generation chess learning application focused on personalised training and practical skill development. I am preparing it for an Android release.
+Chess Basics is an open-source learning application with installable builds for Windows, Linux and Android. The public project documents:
 
-The product aims to connect weakness diagnosis, structured study plans, curated practice and progress review. The next steps are real-world learner and coach testing, product iteration and exploring a sustainable business model.
+- **65 chapters** across three courses: chess fundamentals (7), calculation and tactics (40), and positional strategy (18).
+- **806 theoretical endgame positions**, alongside practical lessons around master games.
+- Personal PGN opening study, decision-based recall and review.
+- Stockfish-assisted analysis, game import, mistake review and solve history.
+- Offline study in installed apps, with optional account-based progress sync.
 
-### [Chess Basics Puzzle Variants](https://github.com/prokofievf1/chess-basics-puzzle-variants)
-A public collection of verified chess PGN exercises, exploring variations such as mirrored positions, colour swaps and added pieces.
+[Download the stable release](https://github.com/prokofievf1/chess-basics-public/releases/latest) · [Release history](https://github.com/prokofievf1/chess-basics-public/releases) · [Report an issue](https://github.com/prokofievf1/chess-basics-public/issues)
 
-## Technical interests
+### Okorp Chess — a more personalised learning loop
+
+My current product direction is a chess learning companion that connects four steps:
+
+1. **Understand:** identify recurring weaknesses rather than only counting wins or puzzle scores.
+2. **Plan:** translate those weaknesses into a manageable study routine.
+3. **Practise:** use targeted positions and structured learning activities.
+4. **Review:** revisit decisions and check whether practice is helping.
+
+Okorp Chess is still being developed, and its effectiveness and commercial model need real-world validation. My near-term priorities are Android release readiness, usability, feedback from players and coaches, and learning how to support regular practice without overwhelming the learner.
+
+### Chess Basics Puzzle Variants — educational data design
+
+This public repository contains three PGN files with 35 exercises each (105 exercise entries, including transformed versions of the same underlying setups). The exercises explore a pawn's first move and en passant through:
+
+- Adding a pawn while preserving accepted answers.
+- Swapping colours and reflecting ranks.
+- Mirroring files left to right.
+
+Valid alternative answers are represented as PGN variations. The purpose is to study how a learning concept can be tested across changed positions, not merely memorised in one arrangement.
+
+[Explore the exercise collection](https://github.com/prokofievf1/chess-basics-puzzle-variants)
+
+## How I approach development
 
 | Area | Focus |
 | --- | --- |
-| Software development | JavaScript, cross-platform applications, offline-first user experiences |
-| Chess technology | Stockfish-based evaluation, PGN workflows, tactical and endgame training |
-| EdTech | Adaptive practice, learning progression, review workflows and educational product design |
+| Software engineering | JavaScript, Git, cross-platform apps, offline-first experiences, iterative testing |
+| Chess technology | Stockfish-based evaluation, PGN workflows, tactical and endgame learning |
+| Product & EdTech | Learner feedback, deliberate practice, progression, review workflows, accessible interfaces |
 | Mathematics & AI | Proof-oriented reasoning, combinatorics, graph theory and formal methods |
 
 I also maintain a [fork of open-math-agents](https://github.com/prokofievf1/open-math-agents) to explore collaborative AI-assisted mathematical research. It is an upstream project, not an original product of mine.
 
-## Beyond software
+## Education and creative work
 
-I study classical piano performance at Helsinki Conservatory, with an interest in solo and chamber music. My studies in mathematics and my experience in chess inform how I approach complex problems, systematic practice and learning design.
+- **Helsinki Conservatory:** classical piano performance, solo and chamber music.
+- **University of Helsinki Open University:** non-degree mathematics coursework.
+- Interests: mathematical reasoning, computer-assisted research, music and educational software.
 
-## Connect
+Studying music has shaped my interest in deliberate practice, feedback, interpretation and long-term skill development.
 
-I'm interested in conversations with educators, chess coaches, developers and early-stage technology founders.
+## Let's connect
 
-[LinkedIn](https://www.linkedin.com/in/jinren-xu-1ba924450/) · [Chess Basics releases](https://github.com/prokofievf1/chess-basics-public/releases)
+I am especially interested in hearing from adult chess learners, chess coaches and club organisers, EdTech researchers, software developers and early-stage founders.
+
+- Where do players struggle when turning game analysis into their next practice session?
+- What would make a digital learning tool useful in a coach's existing workflow?
+- How can a study plan help people form consistent habits without adding unnecessary complexity?
+
+I welcome feedback, potential pilot discussions and conversations about mentorship and early-stage product development.
+
+[LinkedIn](https://www.linkedin.com/in/jinren-xu-1ba924450/) · [Chess Basics](https://github.com/prokofievf1/chess-basics-public) · [Puzzle Variants](https://github.com/prokofievf1/chess-basics-puzzle-variants)
