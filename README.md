@@ -16,7 +16,7 @@ I build learning software around a practical question: **how can someone turn an
 
 ### Chess Basics — learning and practice
 
-Chess Basics is a publicly released learning application with a public source repository with installable builds for Windows, Linux and Android. The public project documents:
+Chess Basics is a publicly released chess learning application. The repository provides source code and installable builds for Windows, Linux and Android. The public project documents:
 
 - **65 chapters** across three courses: chess fundamentals (7), calculation and tactics (40), and positional strategy (18).
 - **806 theoretical endgame positions**, alongside practical lessons around master games.
@@ -28,14 +28,16 @@ Chess Basics is a publicly released learning application with a public source re
 
 ### Okorp Chess — a more personalised learning loop
 
-My current product direction is a chess learning companion that connects four steps:
+I am developing Okorp Chess with collaborators, building on my experience with Chess Basics. The product direction is a chess learning companion that connects four steps:
 
 1. **Understand:** identify recurring weaknesses rather than only counting wins or puzzle scores.
 2. **Plan:** translate those weaknesses into a manageable study routine.
 3. **Practise:** use targeted positions and structured learning activities.
 4. **Review:** revisit decisions and check whether practice is helping.
 
-Okorp Chess is still being developed, and its effectiveness and commercial model need real-world validation. My near-term priorities are Android release readiness, usability, feedback from players and coaches, and learning how to support regular practice without overwhelming the learner.
+My contributions focus on learning-product design, practice data, engine-assisted assessment and software development. We are working toward a reliable path from an actual game to the next targeted exercise, while preserving learner progress and keeping practice separate from competitive results.
+
+**Current stage:** development and release preparation. Internal prototypes and tests are not evidence of adoption or improved learning outcomes. My next priorities are a stable Android beta, usability feedback from adult learners and coaches, and validation of a sustainable business model.
 
 ### Chess Basics Puzzle Variants — educational data design
 
@@ -59,6 +61,13 @@ Valid alternative answers are represented as PGN variations. The purpose is to s
 | Mathematics & AI | Proof-oriented reasoning, combinatorics, graph theory and formal methods |
 
 I also maintain a [fork of open-math-agents](https://github.com/prokofievf1/open-math-agents) to explore collaborative AI-assisted mathematical research. It is an upstream project, not an original product of mine.
+
+### Engineering and product principles
+
+- **Evidence before claims:** distinguish public releases, development prototypes, and results validated with actual users.
+- **Learning by doing:** use playable alternatives, clear feedback, and review of mistakes rather than relying solely on scores.
+- **Maintainability:** use Git-based collaboration, documented decisions, reproducible tests, and explicit release checks; see the public project's [release history](https://github.com/prokofievf1/chess-basics-public/releases) and [build activity](https://github.com/prokofievf1/chess-basics-public/actions).
+- **Respect learner data:** seek consent for research or pilots and avoid exposing personal game or account records in public feedback.
 
 ## Education and creative work
 
