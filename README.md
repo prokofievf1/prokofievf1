@@ -16,7 +16,7 @@ I build learning software around a practical question: **how can someone turn an
 
 ### Chess Basics — learning and practice
 
-Chess Basics is an open-source learning application with installable builds for Windows, Linux and Android. The public project documents:
+Chess Basics is a publicly released learning application with a public source repository with installable builds for Windows, Linux and Android. The public project documents:
 
 - **65 chapters** across three courses: chess fundamentals (7), calculation and tactics (40), and positional strategy (18).
 - **806 theoretical endgame positions**, alongside practical lessons around master games.
